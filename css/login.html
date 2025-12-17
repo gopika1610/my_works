@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Login</title>
+    <style>
+        body {
+            background-color: black;
+            padding: 0px;
+            margin: 0px;
+            
+
+        }
+
+        .login {
+            margin-top:80px;
+            margin-left: 400px;
+            display: flex;
+            align-items: center;
+            width: 300px;
+            height: 500px;
+            background-color: aliceblue;
+            border-radius: 10px;
+            position:relative;
+
+
+        }
+
+        .part1 {
+            color: black;
+            margin-top: 0px;
+
+        }
+
+        h1 {
+            width: 300px;
+            text-align: center;
+            margin-top: 0px;
+        }
+
+        form {
+            margin-left: 15px;
+        }
+
+        h4{
+
+            margin-left: 50%;
+        }
+
+        input[type=submit] {
+            width: 30%;
+            background-color: #4CAF50;
+            padding: 10px;
+            margin: 10px;
+            border-style: none;
+            border-radius: 5px;
+            margin-left: 30%;
+            color: aliceblue;
+            margin-top: 20px;
+        }
+
+        .para {
+            margin-left:25%;
+        }
+        .iconss{
+         /* background-color: #4CAF50 ; */
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+        .iconss a i{
+            color: #4CAF50;
+            font-size: 20px;
+        }
+        
+        
+       
+    </style>
+</head>
+
+<body>
+    <section class="login">
+
+        <div class="part1">
+            <h1>login</h1>
+
+
+            <form>
+                <label for="fname">User name</label>
+                <br><br>
+                <input type="text" id="fname" placeholder="Type your User name"><br><br>
+
+                <label for="lname">Password</label>
+                <br><br>
+                <input type="password" id="lname" placeholder="Type your password"><br>
+                <h4>Forgot password?</h4>
+
+                <input type="submit" name="Login" value=Login>
+
+                <h4 class="para">or sing up using</h4>
+            </form>
+                
+           
+            <div class="iconss" >
+            <a href=#facebook><i class="fa-brands fa-facebook"></i></a>
+            <a href=#google><i class="fa-brands fa-google"></i> </a>
+           <a href="#apple"> <i class="fa-brands fa-apple"></i></a>
+          </div>
+             
+        </div>
+
+
+
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+.one{
+  border-color:white;
+  border-width: 2px;
+  border-style: solid;
+  border-radius:1px;
+  height:150px;
+  width:cover;
+  color: aqua;
+  background-color:black;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  padding-top: 0px;
+  padding-right: 10px;
+  text-transform: capitalize;
+  
+  
+}
+.two{
+  border-color:aliceblue;
+  border-style:solid;
+  border-width: 3px;
+  display: inline-block;
+  padding:10px;
+  margin: 10px;
+  color:aliceblue;
+  width:300px;
+  text-align:center;
+  height:auto;
+ 
+ 
+}
+.one:hover{
+    background-color:rgb(110, 117, 123);
+    cursor: pointer;
+    
+  }
+h2{
+  text-align: center;
+  color:aliceblue;
+  /*font awesome*/
+  /*font finder or font extension*/
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  /*color picker extension to find what color used in website*/
+  text-decoration:underline;
+  text-decoration-color:white;
+}
+  h2{
+ text-shadow:2px 1px;
+ color:white;
+}
+h2:hover{
+  color: pink;
+  
+}
+p{
+  padding:20px;
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+  color: aqua;
+}
+body{
+  margin: 0px;
+  padding:0px;
+  background-color: black;
+}
+.icon{
+  text-align: center;
+  font-size:  100px;
+  color:brown;
+  
+}
+a:link{
+  background-color:rgb(40, 12, 250);
+}
+a:visited{
+  background-color:brown;
+}
+a:active{
+  background-color:blue;
+}
+
+a:hover{
+  background-color: chartreuse;
+}
+
+a{
+  color:yellow;
+  font-size: 50px;
+  text-decoration:none;
+  
+}

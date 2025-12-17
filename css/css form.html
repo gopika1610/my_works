@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css form</title>
+    <style>
+        body{
+            margin:0px;
+            padding:0px;
+      
+        }
+        form{
+            border-radius: 20px;
+            padding:20px;
+            background-color: antiquewhite;
+            width: 800px;
+            height:500px;
+            margin:20px;
+            margin-left: 15%;
+        }
+        label{
+            display: block;
+        }
+        input{
+            display: block;
+        }
+        input[type=text],select{
+        width:90%;
+        border:1px solid #333;
+        padding:10px;
+        margin: 8px;
+        }
+         input[type=text] select:focus{
+            border-width: 1px;
+           
+         }
+
+        input[type=submit]{
+            width: 20%;
+            background-color: #4CAF50;
+            padding:20px;
+            margin:10px;
+            border-style: none;
+             border-radius: 30px;
+             margin-left: 40%;
+             margin-top: 20px;
+        }
+        input:hover{
+            background-color:rgb(184, 170, 170);
+            color: white;
+        }
+        input[type=submit]:hover{
+          background-color: #648b66;
+          color:white;
+          cursor: pointer;
+         
+        }
+        h1{
+            text-align:center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+       
+      
+    </style>
+</head>
+<body>
+  
+    <h1>Form</h1>
+   
+    <form>
+        <label for="fname">First Name</label><br>
+        <input type="text" id="fname"  placeholder="first name"><br>
+
+        <label for="lname">Last Name</label><br>
+        <input type="text" id="lname"  placeholder="last name"><br>
+
+        <label for="dept"> Dpartment</label><br>
+        <select id="dept" name=dept placeholder="department"><br><br>
+            <option value="CSE">Computer science</option>
+            <option value="IT">Information Technology</option>
+            <option value="ECE">Electrical and electronic communication</option>
+        </select><br><br>
+        <input type="submit" name="submit" value=submit>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vela Boutique Landing Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Playfair+Display:wght@700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#e6c75e", /* Soft Gold */
+              "background-light": "#fff8f0", /* Cream */
+              "background-dark": "#36454F", /* Dark Charcoal */
+              "text-light": "#36454F", /* Dark Charcoal */
+              "text-dark": "#fff8f0", /* Cream */
+              "accent": "#FFDAB9", /* Soft Peach */
+            },
+            fontFamily: {
+              "display": ["Playfair Display", "serif"],
+              "body": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-body">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 flex items-center justify-between bg-background-light/80 dark:bg-background-dark/80 p-4 backdrop-blur-sm">
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+<h2 class="font-display text-2xl font-bold tracking-tight text-text-light dark:text-text-dark">Vela Boutique</h2>
+<button class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-text-light dark:text-text-dark">
+<span class="material-symbols-outlined text-3xl">shopping_bag</span>
+</button>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<div class="@container">
+<div class="p-4">
+<div class="flex min-h-[60vh] flex-col items-center justify-center gap-6 rounded-xl bg-cover bg-center bg-no-repeat p-4 text-center @[480px]:gap-8" data-alt="Three mannequins dressed in elegant, flowing dresses against a soft, warm-toned background." style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmtLg8CsKbpC9BmAT8ybX5T6Tx3nCdlVNtcaTdNgZDyOoD_FETCrQHoDzX-1SgC3DZpkq9R6vIQ5blHRHM4n69FD2np2o1RvVjzc-_5EfwoqA_xZ4GBLPmmWTwJ0-zkaYEokhtLSubR-KKj1A3p_32jzEeJSkUm1SvqKr8HF8rcuvmh8t4I-SW4Q5f0IdRERHN6J9xBX1puLeqSQATi6vEeCxOTi3t9_l9fSZGgWB7U2421qBKgbL3SUqy-_CX47UG4zm0toX1BDZ4");'>
+<div class="flex flex-col gap-2">
+<h1 class="font-display text-4xl font-black leading-tight tracking-tight text-white @[480px]:text-5xl">Handcrafted Dresses<br/>• Bespoke Fits •</h1>
+<h2 class="font-body text-base font-normal leading-normal text-white">Discover our exclusive collections made with passion and precision.</h2>
+</div>
+<div class="flex flex-wrap justify-center gap-3">
+<button class="flex min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 bg-primary text-[#36454F] text-base font-bold leading-normal tracking-wide transition-transform hover:scale-105">
+<span class="truncate">Shop Now</span>
+</button>
+<button class="flex min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-6 border-2 border-white bg-transparent text-white text-base font-bold leading-normal tracking-wide transition-transform hover:scale-105">
+<span class="truncate">Book Fitting</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Collections Section -->
+<section class="py-8">
+<h2 class="font-display text-center text-3xl font-bold leading-tight tracking-tight text-text-light dark:text-text-dark px-4 pb-6">Featured Collections</h2>
+<div class="grid grid-cols-1 gap-6 px-4">
+<!-- Card 1: Party Collection -->
+<div class="flex flex-col items-stretch justify-start rounded-xl bg-white/50 dark:bg-white/10 shadow-sm transition-shadow hover:shadow-lg">
+<div class="aspect-video w-full rounded-t-xl bg-cover bg-center bg-no-repeat" data-alt="A vibrant, sequined party dress on a mannequin." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAgdQbCQqRMy20y8XQKIyEHe0nkb2gG_BHOlnQSdKXzCTdaD-Q3cDT7c4DmYG0C_hGB-Mf34JsXHjcdAxlXg3lZTZcaDNGLpNP1zqhqvOPI36ttJcLncOZexW2LSF4ELjLv4HRYQx8pQCD6XHlNUDuZfvY5qQB_NRpujQ7iKGn4dAVjNSbV_wXBjmrDiAbMREkKBVf5CNwZoo6v9CLRUl1jrhmsOlp9K1Ds1KD3cSKjhbajseSP8gwKzKO_-vuSDk91UWfmiFMp6Ox0");'></div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-2 p-4">
+<p class="font-display text-2xl font-bold leading-tight text-text-light dark:text-text-dark">Party Collection</p>
+<div class="flex items-end justify-between gap-3">
+<div class="flex flex-col gap-1">
+<p class="font-body text-base font-normal leading-normal text-text-light/70 dark:text-text-dark/70">Dazzle at your next event</p>
+<p class="font-body text-base font-normal leading-normal text-text-light/70 dark:text-text-dark/70">$150 - $450</p>
+</div>
+<button class="flex h-10 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full px-5 bg-primary text-[#36454F] text-sm font-bold">
+<span class="truncate">Explore</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Casual Collection -->
+<div class="flex flex-col items-stretch justify-start rounded-xl bg-white/50 dark:bg-white/10 shadow-sm transition-shadow hover:shadow-lg">
+<div class="aspect-video w-full rounded-t-xl bg-cover bg-center bg-no-repeat" data-alt="A woman wearing a comfortable and stylish linen sundress." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAuvczv_TncY5gE6Nv0zc6YriT3SfQG6UBn1Mt2l6LssmBNI9_CEQkafFiq2y3dOo0gDA0d1qiv4Li1npQCQ9MUR9y3klBWQ5nhXRd9puSQUPOToM3Hnx1XmVrUvdyIuuiPpij4-pjP1lmlIuYTTJbDUz2iZpT5Svqv9oI10ciIB61YT4W7B6X_IZ9B-1FAUdugARpgziJh0G11wkA54BnHR2Z-UErUzF_nx1YuXM25l6Or3-LVt_aHt8YZSqIL5pui5O6c-uAn3A9G");'></div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-2 p-4">
+<p class="font-display text-2xl font-bold leading-tight text-text-light dark:text-text-dark">Casual Collection</p>
+<div class="flex items-end justify-between gap-3">
+<div class="flex flex-col gap-1">
+<p class="font-body text-base font-normal leading-normal text-text-light/70 dark:text-text-dark/70">Effortless style for everyday</p>
+<p class="font-body text-base font-normal leading-normal text-text-light/70 dark:text-text-dark/70">$80 - $220</p>
+</div>
+<button class="flex h-10 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full px-5 bg-primary text-[#36454F] text-sm font-bold">
+<span class="truncate">Explore</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3: Bridal Collection -->
+<div class="flex flex-col items-stretch justify-start rounded-xl bg-white/50 dark:bg-white/10 shadow-sm transition-shadow hover:shadow-lg">
+<div class="aspect-video w-full rounded-t-xl bg-cover bg-center bg-no-repeat" data-alt="An elegant white lace bridal gown on display." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDzOIGKUT7GbbONUS2nxYk807MabCvPdXPNRyfvtsTsJOpfD_rwzrZj2okC4ln2FEpAvUiM_jwoNVOhG5GXDq-c3sSg9Q4as7YCcT2e51LgNEgEOeCRXaVz2aRo2ig14N8FKg1W9veThB36_WeCSso3ZDZOVb3mtj47oWmfewm8MvJEhTTELyIUFo9rQwFc59VT3dvqdNXgihEhFtK_p8wW_Fwb2wg2hU3yFrdZ8B8n8EAtJHWqD2hG8XHBzzThb80RlS2LzIBNjJ7s");'></div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-2 p-4">
+<p class="font-display text-2xl font-bold leading-tight text-text-light dark:text-text-dark">Bridal Collection</p>
+<div class="flex items-end justify-between gap-3">
+<div class="flex flex-col gap-1">
+<p class="font-body text-base font-normal leading-normal text-text-light/70 dark:text-text-dark/70">For your special day</p>
+<p class="font-body text-base font-normal leading-normal text-text-light/70 dark:text-text-dark/70">$800 - $3000</p>
+</div>
+<button class="flex h-10 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full px-5 bg-primary text-[#36454F] text-sm font-bold">
+<span class="truncate">Explore</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="mt-12 bg-accent/30 dark:bg-white/5 py-12 px-4">
+<div class="container mx-auto flex flex-col items-center gap-6 text-center text-text-light dark:text-text-dark">
+<h3 class="font-display text-2xl font-bold">Join the Vela List</h3>
+<p class="max-w-md font-body">Sign up for exclusive offers, new collection announcements, and a look behind the seams.</p>
+<form class="flex w-full max-w-sm flex-col gap-3 sm:flex-row">
+<input class="w-full flex-grow rounded-full border-none bg-background-light dark:bg-background-dark px-4 py-3 text-text-light dark:text-text-dark placeholder-text-light/50 dark:placeholder-text-dark/50 focus:ring-2 focus:ring-primary" placeholder="Enter your email" type="email"/>
+<button class="flex items-center justify-center rounded-full h-12 px-6 bg-primary text-[#36454F] text-base font-bold leading-normal tracking-wide" type="submit">
+<span>Subscribe</span>
+</button>
+</form>
+<div class="flex items-center gap-4 pt-4">
+<a class="text-text-light dark:text-text-dark" href="#"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg></a>
+<a class="text-text-light dark:text-text-dark" href="#"><svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M22 4s-.7 2.1-2 3.4c1.6 1.4 3.3 4.9 3.3 9.7a10 10 0 0 1-2.1 6.3c-1.4 1.6-3.3 3.3-9.7 3.3-3.3 0-5.4-1.4-8.1-4.4a10.8 10.8 0 0 1-3.3-8.8c0-5.4 3.3-10.8 10.8-10.8 1.4 0 2.8.2 4.2.5"></path><path d="M12 12c-2 0-3.5-1.5-3.5-3.5S10 5 12 5s3.5 1.5 3.5 3.5c0 .3 0 .6-.1.9"></path><path d="M15.4 11.6c-2.3.2-4.3 2.3-4.5 4.6-.2 2.4 1.7 4.5 4.1 4.7 2.4.2 4.5-1.7 4.7-4.1.2-2.3-1.6-4.3-3.9-4.6"></path><path d="M10.8 14.5c.2-2.3 2.3-4.3 4.6-4.5 2.4-.2 4.5 1.7 4.7 4.1.2 2.4-1.7 4.5-4.1 4.7-2.3.2-4.3-1.6-4.6-3.9"></path></svg></a>
+</div>
+<div class="mt-4 border-t border-text-light/20 dark:border-text-dark/20 pt-6 text-sm text-text-light/70 dark:text-text-dark/70">
+<p>© 2024 Vela Boutique. All Rights Reserved.</p>
+<div class="mt-2 flex gap-4">
+<a class="hover:underline" href="#">Privacy Policy</a>
+<span>•</span>
+<a class="hover:underline" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
