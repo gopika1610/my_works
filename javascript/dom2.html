@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+<input type="text" placeholder="num1" id="num1">
+<input type="text" placeholder="num2" id="num2"><br>
+<input type="submit" value="add" onclick="fun()">
+<p id="out"></p>
+
+<script>
+    function fun(){
+        val1=Number(document.getElementById('num1').value);
+        val2=Number(document.getElementById('num2').value);
+        document.getElementById('out').innerHTML=val1+val2;
+
+
+    }
+    document.addEventListener("keydown", function(event) {
+    console.log("Key pressed:", event.key);
+});
+
+</script>
+</body>
+
+</html>

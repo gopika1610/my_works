@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <button id="colorBtn">Hover over me!</button>
+
+<script>
+const btn = document.getElementById("colorBtn");
+
+btn.addEventListener("mouseover", () => {
+  btn.style.backgroundColor = "yellow";
+  btn.style.border="2px solid red"
+});
+
+btn.addEventListener("mouseout", () => {
+  btn.style.backgroundColor = "lightblue";
+});
+
+btn.addEventListener("click", () => {
+  alert("Button clicked!");
+});
+</script>
+
+<form id="myForm">
+  <input type="text" id="name" placeholder="Enter name">
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+const form = document.getElementById("myForm");
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault(); // prevent actual form submission
+  const name = document.getElementById("name").value;
+  if(name === "") alert("Please enter your name!");
+  else alert("Form submitted successfully!");
+});
+</script>
+
+</body>
+</html>
