@@ -1,7 +1,7 @@
 let emailId = document.getElementById("email-id");
 let icon = document.getElementById("icon");
 let para = document.getElementById("error");
-let mailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+let mailRegex = /^[a-zA-Z][a-zA-Z0-9\-\_\.]+@[a-zA-Z0-9]{2,}\.[a-zA-Z0-9]{2,}$/;
 
 function checker(){
       let emailValue= emailId.value;
