@@ -1,0 +1,6 @@
+.product-card img {
+  width: 100%;
+  height: 220px;        /* un design-ku ethutha height */
+  object-fit: cover;   /* 👈 important */
+  border-radius: 8px;
+}

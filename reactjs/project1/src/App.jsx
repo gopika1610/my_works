@@ -1,26 +1,27 @@
-import React from 'react'
-import pic from './assets/food3.jpg'
-import New from './New'
-import './App.css'
+import { useState } from "react";
+import Form from "./Form";
+import NavBar from "./NavBar";
+import { BrowserRouter, Routes, Route } from "react-router-dom"
+import Home from "./pages/Home";
+import About from "./pages/About";
+import Carousel from "./carousel";
+import Demo from "./Demo";
+import Demo1 from "./Demo1";
+
+import Counter from "./counter";
 
 function App() {
-  const a=10;
-  const name ="priya"
-  const back=true
-  return (
-    <>
-    <div>
-      <p>Lorem, ipsum dolor.
-      </p>
-      <img src={pic} alt=""  className="picture" style={{width:"200px",height:"300px"}}/>
-<p>name : {name}</p>
-<p>number : {a}</p>
 
-<button className={(back==true?"red":"normal")}>{back==true?"red color":"normal color"}</button>
-    </div>
-    <New fun="just" ff="aaa" top="hello"/>
-  </>
+  return (
+  <>
+      <Counter/>
+    
+      
+
+</>
+
+
   )
 }
 
-export default App
+export default App;

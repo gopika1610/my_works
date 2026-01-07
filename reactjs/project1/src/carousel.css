@@ -1,0 +1,9 @@
+.hero-img {
+  height: 400px;
+  object-fit: cover;
+}
+
+.carousel {
+  border: 3px solid #9b1414;
+}
+
